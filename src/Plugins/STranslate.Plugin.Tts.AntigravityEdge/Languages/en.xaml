@@ -1,0 +1,11 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <sys:String x:Key="STranslate_Plugin_Tts_AntigravityEdge_Voice">Voice</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_AntigravityEdge_Voice_Description">Select a preset English voice or type any Microsoft Edge Neural voice name</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_AntigravityEdge_Speed">Speed</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_AntigravityEdge_Pitch">Pitch</sys:String>
+
+</ResourceDictionary>

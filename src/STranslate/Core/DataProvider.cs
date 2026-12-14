@@ -26,6 +26,8 @@ public class DataProvider
         DropdownDataGeneric<ProxyType>.UpdateLabels(ProxyTypes);
         DropdownDataGeneric<LanguageDetectorType>.UpdateLabels(LanguageDetectors);
         DropdownDataGeneric<ElementTheme>.UpdateLabels(ColorSchemes);
+        DropdownDataGeneric<WindowBackdropMode>.UpdateLabels(WindowBackdropModes);
+        DropdownDataGeneric<FontPresetMode>.UpdateLabels(FontPresetModes);
         DropdownDataGeneric<LineBreakHandleType>.UpdateLabels(LineBreakHandleTypes);
         DropdownDataGeneric<TextSeparatorHandleType>.UpdateLabels(TextSeparatorHandleTypes);
         DropdownDataGeneric<TextSeparatorHandleScope>.UpdateLabels(TextSeparatorHandleScopes);
@@ -78,6 +80,22 @@ public class DataProvider
     public class ColorSchemeData : DropdownDataGeneric<ElementTheme> { }
     public List<ColorSchemeData> ColorSchemes { get; } =
         DropdownDataGeneric<ElementTheme>.GetValues<ColorSchemeData>("ColorScheme");
+
+    #endregion
+
+    #region WindowBackdropModes
+
+    public class WindowBackdropModeData : DropdownDataGeneric<WindowBackdropMode> { }
+    public List<WindowBackdropModeData> WindowBackdropModes { get; } =
+        DropdownDataGeneric<WindowBackdropMode>.GetValues<WindowBackdropModeData>("WindowBackdropMode");
+
+    #endregion
+
+    #region FontPresetModes
+
+    public class FontPresetModeData : DropdownDataGeneric<FontPresetMode> { }
+    public List<FontPresetModeData> FontPresetModes { get; } =
+        DropdownDataGeneric<FontPresetMode>.GetValues<FontPresetModeData>("FontPresetMode");
 
     #endregion
 

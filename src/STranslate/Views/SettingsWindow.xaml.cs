@@ -33,6 +33,8 @@ public partial class SettingsWindow
             DataContext = _viewModel;
 
             InitializeComponent();
+            var settings = _serviceScope.ServiceProvider.GetRequiredService<Settings>();
+            WindowBackdropService.ApplyToWindow(this, settings.WindowBackdrop);
         }
         catch
         {

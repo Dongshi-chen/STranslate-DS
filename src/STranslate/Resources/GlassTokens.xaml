@@ -1,0 +1,28 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!--#region CornerRadius Tokens-->
+
+    <CornerRadius x:Key="STCardCornerRadius">10</CornerRadius>
+    <CornerRadius x:Key="STControlCornerRadius">6</CornerRadius>
+    <CornerRadius x:Key="STBadgeCornerRadius">5</CornerRadius>
+
+    <!--#endregion-->
+
+    <!--#region Glass Surface Brush Tokens (Updated at runtime by WindowBackdropService)-->
+
+    <SolidColorBrush x:Key="STGlassCardBackground" Color="#D2FFFFFF" />
+    <SolidColorBrush x:Key="STGlassSubtleBackground" Color="#A6FFFFFF" />
+    <SolidColorBrush x:Key="STGlassCardBorderBrush" Color="#16000000" />
+    <SolidColorBrush x:Key="STGlassDividerBrush" Color="#0E000000" />
+
+    <!--#endregion-->
+
+    <!--#region Typography Tokens-->
+
+    <FontFamily x:Key="STReadingFontFamily">Microsoft YaHei UI</FontFamily>
+
+    <!--#endregion-->
+
+</ResourceDictionary>

@@ -117,6 +117,8 @@
     <sys:String x:Key="General_ShowQrCodeItemInNotifyIconMenu">نمایش گزینه‌ی کُد QR در منوی سینی</sys:String>
     <sys:String x:Key="General_ColorTheme">تم رنگی</sys:String>
     <sys:String x:Key="General_ColorThemeDescription">تم رنگی مورد نظر برای نمایش را انتخاب کنید.</sys:String>
+    <sys:String x:Key="General_WindowBackdrop">Window Backdrop</sys:String>
+    <sys:String x:Key="General_WindowBackdropDescription">Choose the native window backdrop material (requires Win11 22H2+).</sys:String>
     <sys:String x:Key="General_ColorThemeButtonVisible">نمایش دکمه تم رنگی در رابط اصلی</sys:String>
     <sys:String x:Key="General_HideInputBox">پنهان کردن کادر ورودی</sys:String>
     <sys:String x:Key="General_HideInputBoxDescription">آیا کادر ورودی پنهان شود یا خیر.</sys:String>
@@ -155,6 +157,8 @@
     <sys:String x:Key="General_ShowBackTranslation">نمایش دکمه ترجمه بازگشتی (Back Translation)</sys:String>
     <sys:String x:Key="General_ShowPrompt">نمایش پرامپت</sys:String>
     <sys:String x:Key="General_ShowPromptDescription">نمایش یا عدم نمایش دکمه تغییر پرامپت سرویس‌های ترجمه هوش مصنوعی در رابط اصلی</sys:String>
+    <sys:String x:Key="General_FontPreset">Font Style Preset</sys:String>
+    <sys:String x:Key="General_FontPresetDescription">Composite CJK/Latin font presets; "Default" uses the custom font below.</sys:String>
     <sys:String x:Key="General_FontFamily">فونت</sys:String>
     <sys:String x:Key="General_HistoryCount">تعداد سوابق تاریخچه</sys:String>
     <sys:String x:Key="General_CopyAfterTranslation">کپی پس از ترجمه</sys:String>
@@ -617,6 +621,17 @@ localhost;127.*;10.*;192.168.*;*.example.com</sys:String>
     <sys:String x:Key="ColorSchemeDefault">پیروی از سیستم</sys:String>
     <sys:String x:Key="ColorSchemeLight">روشن</sys:String>
     <sys:String x:Key="ColorSchemeDark">تاریک</sys:String>
+
+    <sys:String x:Key="WindowBackdropModeAuto">Smart Auto</sys:String>
+    <sys:String x:Key="WindowBackdropModeAcrylic">Acrylic</sys:String>
+    <sys:String x:Key="WindowBackdropModeAcrylicAlwaysOn">Always-On Acrylic</sys:String>
+    <sys:String x:Key="WindowBackdropModeMica">Mica</sys:String>
+    <sys:String x:Key="WindowBackdropModeMicaAlt">Mica Alt</sys:String>
+    <sys:String x:Key="WindowBackdropModeNone">Solid (None)</sys:String>
+
+    <sys:String x:Key="FontPresetModeDefault">Default (Use Font Below)</sys:String>
+    <sys:String x:Key="FontPresetModeGoogleSans">Modern Sans (Google Style)</sys:String>
+    <sys:String x:Key="FontPresetModeClaudeEditorial">Editorial Reading (Claude Style)</sys:String>
 
     <sys:String x:Key="LangEnumAuto">تشخیص خودکار</sys:String>
     <sys:String x:Key="LangEnumChineseSimplified">چینی (ساده‌شده)</sys:String>

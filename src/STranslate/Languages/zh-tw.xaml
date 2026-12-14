@@ -116,6 +116,8 @@
     <sys:String x:Key="General_ShowQrCodeItemInNotifyIconMenu">托盤顯示二維碼選項</sys:String>
     <sys:String x:Key="General_ColorTheme">顏色主題</sys:String>
     <sys:String x:Key="General_ColorThemeDescription">選擇要顯示的顏色主題。</sys:String>
+    <sys:String x:Key="General_WindowBackdrop">視窗背景材質</sys:String>
+    <sys:String x:Key="General_WindowBackdropDescription">選擇視窗原生質感（智慧推薦：主窗雲母增強、彈窗毛玻璃、設定雲母，需 Win11 22H2+）。</sys:String>
     <sys:String x:Key="General_ColorThemeButtonVisible">主界面顯示顏色主題按鈕</sys:String>
     <sys:String x:Key="General_HideInputBox">隱藏輸入框</sys:String>
     <sys:String x:Key="General_HideInputBoxDescription">是否要隱藏輸入框。</sys:String>
@@ -154,6 +156,8 @@
     <sys:String x:Key="General_ShowBackTranslation">顯示回譯按鈕</sys:String>
     <sys:String x:Key="General_ShowPrompt">提示詞</sys:String>
     <sys:String x:Key="General_ShowPromptDescription">主介面是否顯示 AI 翻譯服務的提示詞切換按鈕</sys:String>
+    <sys:String x:Key="General_FontPreset">字體風格預設</sys:String>
+    <sys:String x:Key="General_FontPresetDescription">支援中英複合字體混排；選擇「系統預設」時沿用下方自訂字體。</sys:String>
     <sys:String x:Key="General_FontFamily">字體</sys:String>
     <sys:String x:Key="General_HistoryCount">歷史記錄數量</sys:String>
     <sys:String x:Key="General_CopyAfterTranslation">翻譯後複製</sys:String>
@@ -610,6 +614,17 @@
     <sys:String x:Key="ColorSchemeDefault">跟隨系統</sys:String>
     <sys:String x:Key="ColorSchemeLight">明亮</sys:String>
     <sys:String x:Key="ColorSchemeDark">黑暗</sys:String>
+
+    <sys:String x:Key="WindowBackdropModeAuto">智慧推薦</sys:String>
+    <sys:String x:Key="WindowBackdropModeAcrylic">毛玻璃 (Acrylic)</sys:String>
+    <sys:String x:Key="WindowBackdropModeAcrylicAlwaysOn">常駐毛玻璃 (Acrylic 常亮)</sys:String>
+    <sys:String x:Key="WindowBackdropModeMica">雲母 (Mica)</sys:String>
+    <sys:String x:Key="WindowBackdropModeMicaAlt">雲母增強 (Mica Alt)</sys:String>
+    <sys:String x:Key="WindowBackdropModeNone">純色 (None)</sys:String>
+
+    <sys:String x:Key="FontPresetModeDefault">系統預設（跟隨下方字體）</sys:String>
+    <sys:String x:Key="FontPresetModeGoogleSans">現代無襯線（Google 風）</sys:String>
+    <sys:String x:Key="FontPresetModeClaudeEditorial">優雅書卷正文（Claude 風）</sys:String>
 
     <sys:String x:Key="LangEnumAuto">自動識別</sys:String>
     <sys:String x:Key="LangEnumChineseSimplified">簡體中文</sys:String>

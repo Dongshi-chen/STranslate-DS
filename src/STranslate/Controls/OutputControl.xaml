@@ -88,7 +88,7 @@
             </Style>
         </DataTemplate.Resources>
         <Expander
-            Margin="0,0,0,5"
+            Margin="0,0,0,8"
             Padding="0"
             HorizontalAlignment="Stretch"
             control:ExpanderAttach.HasResult="{Binding Plugin.DictionaryResult.ResultType, Converter={cnvt:DictionaryResultSuccessErrorBoolConverter}}"
@@ -245,6 +245,7 @@
                             Background="Transparent"
                             BorderBrush="{x:Null}"
                             BorderThickness="0"
+                            FontFamily="{DynamicResource STReadingFontFamily}"
                             Foreground="{DynamicResource {x:Static ui:ThemeKeys.SystemControlErrorTextForegroundBrushKey}}"
                             IsReadOnly="True"
                             Text="{Binding Plugin.DictionaryResult.Text}"
@@ -261,6 +262,7 @@
                             <!--  单词显示  -->
                             <TextBox
                                 Margin="0,0,0,12"
+                                FontFamily="{DynamicResource STReadingFontFamily}"
                                 FontSize="{DynamicResource STControlFontSize16}"
                                 FontWeight="SemiBold"
                                 Foreground="{DynamicResource {x:Static ui:ThemeKeys.TextControlForegroundKey}}"
@@ -347,6 +349,7 @@
                                             <TextBox
                                                 Grid.Column="1"
                                                 Margin="4,0,0,0"
+                                                FontFamily="{DynamicResource STReadingFontFamily}"
                                                 IsReadOnly="True"
                                                 Style="{DynamicResource TextBlockSimilarStyle}"
                                                 Text="{Binding Means, Converter={cnvt:CollectionToStringConverter}, ConverterParameter=；}"
@@ -456,7 +459,7 @@
             </Style>
         </DataTemplate.Resources>
         <Expander
-            Margin="0,0,0,5"
+            Margin="0,0,0,8"
             Padding="0"
             HorizontalAlignment="Stretch"
             control:ExpanderAttach.HasResult="{Binding Plugin.TransResult.Text, Converter={cnvt:StringToBoolInverseConverter}}"
@@ -670,6 +673,7 @@
                                 Background="Transparent"
                                 BorderBrush="{x:Null}"
                                 BorderThickness="0"
+                                FontFamily="{DynamicResource STReadingFontFamily}"
                                 IsReadOnly="True"
                                 SnapsToDevicePixels="True"
                                 Text="{Binding Plugin.TransResult.Text}"
@@ -797,6 +801,7 @@
                                     Background="Transparent"
                                     BorderBrush="{x:Null}"
                                     BorderThickness="0"
+                                    FontFamily="{DynamicResource STReadingFontFamily}"
                                     IsReadOnly="True"
                                     Text="{Binding Plugin.TransBackResult.Text}"
                                     TextWrapping="Wrap">

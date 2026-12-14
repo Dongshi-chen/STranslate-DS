@@ -927,6 +927,21 @@
                         SelectedValuePath="Value" />
                 </ui:SettingsCard>
 
+                <ui:SettingsCard
+                    Description="{DynamicResource General_WindowBackdropDescription}"
+                    Header="{DynamicResource General_WindowBackdrop}"
+                    IsEnabled="{Binding IsWindowBackdropSupported}">
+                    <ui:SettingsCard.HeaderIcon>
+                        <ui:FontIcon Icon="{x:Static ui:FluentSystemIcons.Sparkle_20_Regular}" />
+                    </ui:SettingsCard.HeaderIcon>
+                    <ComboBox
+                        MaxWidth="200"
+                        DisplayMemberPath="Display"
+                        ItemsSource="{Binding DataProvider.WindowBackdropModes}"
+                        SelectedValue="{Binding Settings.WindowBackdrop}"
+                        SelectedValuePath="Value" />
+                </ui:SettingsCard>
+
                 <ui:SettingsExpander Description="{DynamicResource General_HideInputBoxDescription}" Header="{DynamicResource General_HideInputBox}">
                     <ui:SettingsExpander.HeaderIcon>
                         <ui:FontIcon Icon="{x:Static ui:FluentSystemIcons.SlideHide_20_Regular}" />
@@ -1044,6 +1059,18 @@
                 </ui:SettingsCard>
 
                 <control:CardGroup>
+
+                    <ui:SettingsCard Description="{DynamicResource General_FontPresetDescription}" Header="{DynamicResource General_FontPreset}">
+                        <ui:SettingsCard.HeaderIcon>
+                            <ui:FontIcon Icon="{x:Static ui:FluentSystemIcons.TextGrammarCheckmark_20_Regular}" />
+                        </ui:SettingsCard.HeaderIcon>
+                        <ComboBox
+                            MaxWidth="240"
+                            DisplayMemberPath="Display"
+                            ItemsSource="{Binding DataProvider.FontPresetModes}"
+                            SelectedValue="{Binding Settings.FontPreset}"
+                            SelectedValuePath="Value" />
+                    </ui:SettingsCard>
 
                     <ui:SettingsCard Header="{DynamicResource General_FontFamily}">
                         <ui:SettingsCard.HeaderIcon>

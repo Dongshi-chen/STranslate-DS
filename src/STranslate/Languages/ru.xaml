@@ -116,6 +116,8 @@
     <sys:String x:Key="General_ShowQrCodeItemInNotifyIconMenu">Показывать «QR-код» в меню трея</sys:String>
     <sys:String x:Key="General_ColorTheme">Цветовая тема</sys:String>
     <sys:String x:Key="General_ColorThemeDescription">Выберите цветовую тему оформления.</sys:String>
+    <sys:String x:Key="General_WindowBackdrop">Window Backdrop</sys:String>
+    <sys:String x:Key="General_WindowBackdropDescription">Choose the native window backdrop material (requires Win11 22H2+).</sys:String>
     <sys:String x:Key="General_ColorThemeButtonVisible">Показывать кнопку цветовой темы в главном окне</sys:String>
     <sys:String x:Key="General_HideInputBox">Скрыть поле ввода</sys:String>
     <sys:String x:Key="General_HideInputBoxDescription">Скрывать ли поле ввода.</sys:String>
@@ -154,6 +156,8 @@
     <sys:String x:Key="General_ShowBackTranslation">Показывать кнопку обратного перевода</sys:String>
     <sys:String x:Key="General_ShowPrompt">Показывать переключатель промпта</sys:String>
     <sys:String x:Key="General_ShowPromptDescription">Показывать ли в главном окне кнопку переключения промпта для ИИ-сервисов перевода</sys:String>
+    <sys:String x:Key="General_FontPreset">Font Style Preset</sys:String>
+    <sys:String x:Key="General_FontPresetDescription">Composite CJK/Latin font presets; "Default" uses the custom font below.</sys:String>
     <sys:String x:Key="General_FontFamily">Шрифт</sys:String>
     <sys:String x:Key="General_HistoryCount">Количество записей в истории</sys:String>
     <sys:String x:Key="General_CopyAfterTranslation">Копировать после перевода</sys:String>
@@ -607,6 +611,17 @@
     <sys:String x:Key="ColorSchemeDefault">Системная</sys:String>
     <sys:String x:Key="ColorSchemeLight">Светлая</sys:String>
     <sys:String x:Key="ColorSchemeDark">Тёмная</sys:String>
+
+    <sys:String x:Key="WindowBackdropModeAuto">Smart Auto</sys:String>
+    <sys:String x:Key="WindowBackdropModeAcrylic">Acrylic</sys:String>
+    <sys:String x:Key="WindowBackdropModeAcrylicAlwaysOn">Always-On Acrylic</sys:String>
+    <sys:String x:Key="WindowBackdropModeMica">Mica</sys:String>
+    <sys:String x:Key="WindowBackdropModeMicaAlt">Mica Alt</sys:String>
+    <sys:String x:Key="WindowBackdropModeNone">Solid (None)</sys:String>
+
+    <sys:String x:Key="FontPresetModeDefault">Default (Use Font Below)</sys:String>
+    <sys:String x:Key="FontPresetModeGoogleSans">Modern Sans (Google Style)</sys:String>
+    <sys:String x:Key="FontPresetModeClaudeEditorial">Editorial Reading (Claude Style)</sys:String>
 
     <sys:String x:Key="LangEnumAuto">Авто</sys:String>
     <sys:String x:Key="LangEnumChineseSimplified">Китайский (упрощённый)</sys:String>

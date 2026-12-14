@@ -1,0 +1,10 @@
+{
+  "PluginID": "b4e9c1d2a7f0483992e6f1c5d8a3047e",
+  "Name": "Antigravity-New TTS",
+  "Description": "Direct Microsoft Edge Text-to-Speech plugin for STranslate",
+  "Author": "Dongshi-chen",
+  "Version": "1.0.0",
+  "Website": "https://github.com/Dongshi-chen/STranslate-DS",
+  "ExecuteFileName": "STranslate.Plugin.Tts.AntigravityEdge.dll",
+  "IconPath": "icon.png"
+}

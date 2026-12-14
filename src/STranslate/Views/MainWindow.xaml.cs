@@ -128,6 +128,7 @@ public partial class MainWindow : IDisposable
         };
 
         InitializeComponent();
+        WindowBackdropService.ApplyToWindow(this, _settings.WindowBackdrop);
 
         //Notification.Show("STranslate", "Welcome to STranslate!");
     }

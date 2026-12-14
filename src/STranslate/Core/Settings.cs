@@ -24,6 +24,8 @@ public partial class Settings : ObservableObject
     [ObservableProperty] public partial bool AutoStartup { get; set; } = false;
     [ObservableProperty] public partial StartMode StartMode { get; set; } = StartMode.Normal;
 
+    [ObservableProperty] public partial FontPresetMode FontPreset { get; set; } = FontPresetMode.Default;
+
     [ObservableProperty] public partial string FontFamily { get; set; } = Win32Helper.GetSystemDefaultFont();
 
     /// <summary>
@@ -54,6 +56,8 @@ public partial class Settings : ObservableObject
     [ObservableProperty] public partial bool AutoCheckUpdate { get; set; } = true;
 
     [ObservableProperty] public partial ElementTheme ColorScheme { get; set; }
+
+    [ObservableProperty] public partial WindowBackdropMode WindowBackdrop { get; set; } = WindowBackdropMode.Auto;
 
     [ObservableProperty] public partial HistoryLimit HistoryLimit { get; set; } = HistoryLimit.Limit1000;
 
@@ -567,6 +571,7 @@ public partial class Settings : ObservableObject
             case nameof(Language):
                 ApplyLanguage();
                 break;
+            case nameof(FontPreset):
             case nameof(FontFamily):
                 ApplyFontFamily();
                 break;
@@ -575,6 +580,9 @@ public partial class Settings : ObservableObject
                 break;
             case nameof(ColorScheme):
                 ApplyTheme();
+                break;
+            case nameof(WindowBackdrop):
+                ApplyBackdrop();
                 break;
             case nameof(HideWhenDeactivated):
                 ApplyDeactived();
@@ -679,11 +687,9 @@ public partial class Settings : ObservableObject
             return;
         }
 
-        App.Current.Resources["ContentControlThemeFontFamily"] = new FontFamily(FontFamily);
-
-        // https://github.com/iNKORE-NET/UI.WPF.Modern/releases/tag/v0.10.2
-        // https://github.com/iNKORE-NET/UI.WPF.Modern/issues/396
-        //App.Current.Resources[System.Windows.SystemFonts.MessageFontFamilyKey] = new FontFamily(FontFamily);
+        var (uiFont, readingFont) = FontPresetService.ResolveFonts(FontPreset, FontFamily);
+        App.Current.Resources["ContentControlThemeFontFamily"] = uiFont;
+        App.Current.Resources["STReadingFontFamily"] = readingFont;
     }
 
     private void ApplyFontSize()
@@ -725,6 +731,13 @@ public partial class Settings : ObservableObject
                 ThemeManager.SetRequestedTheme(notifyIcon.ContextMenu, ColorScheme);
             }
         }
+
+        ApplyBackdrop();
+    }
+
+    private void ApplyBackdrop()
+    {
+        WindowBackdropService.ApplyAll(WindowBackdrop, ColorScheme);
     }
 
     private void ApplyDeactived()

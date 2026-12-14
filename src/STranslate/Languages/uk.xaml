@@ -116,6 +116,8 @@
     <sys:String x:Key="General_ShowQrCodeItemInNotifyIconMenu">Показувати «QR-код» у меню трея</sys:String>
     <sys:String x:Key="General_ColorTheme">Кольорова тема</sys:String>
     <sys:String x:Key="General_ColorThemeDescription">Виберіть кольорову тему оформлення.</sys:String>
+    <sys:String x:Key="General_WindowBackdrop">Window Backdrop</sys:String>
+    <sys:String x:Key="General_WindowBackdropDescription">Choose the native window backdrop material (requires Win11 22H2+).</sys:String>
     <sys:String x:Key="General_ColorThemeButtonVisible">Показувати кнопку кольорової теми в головному вікні</sys:String>
     <sys:String x:Key="General_HideInputBox">Приховати поле введення</sys:String>
     <sys:String x:Key="General_HideInputBoxDescription">Чи приховувати поле введення.</sys:String>
@@ -154,6 +156,8 @@
     <sys:String x:Key="General_ShowBackTranslation">Показувати кнопку зворотного перекладу</sys:String>
     <sys:String x:Key="General_ShowPrompt">Показувати перемикач промпту</sys:String>
     <sys:String x:Key="General_ShowPromptDescription">Чи показувати в головному вікні кнопку перемикання промпту для ШІ-сервісів перекладу</sys:String>
+    <sys:String x:Key="General_FontPreset">Font Style Preset</sys:String>
+    <sys:String x:Key="General_FontPresetDescription">Composite CJK/Latin font presets; "Default" uses the custom font below.</sys:String>
     <sys:String x:Key="General_FontFamily">Шрифт</sys:String>
     <sys:String x:Key="General_HistoryCount">Кількість записів в історії</sys:String>
     <sys:String x:Key="General_CopyAfterTranslation">Копіювати після перекладу</sys:String>
@@ -607,6 +611,17 @@
     <sys:String x:Key="ColorSchemeDefault">Системна</sys:String>
     <sys:String x:Key="ColorSchemeLight">Світла</sys:String>
     <sys:String x:Key="ColorSchemeDark">Темна</sys:String>
+
+    <sys:String x:Key="WindowBackdropModeAuto">Smart Auto</sys:String>
+    <sys:String x:Key="WindowBackdropModeAcrylic">Acrylic</sys:String>
+    <sys:String x:Key="WindowBackdropModeAcrylicAlwaysOn">Always-On Acrylic</sys:String>
+    <sys:String x:Key="WindowBackdropModeMica">Mica</sys:String>
+    <sys:String x:Key="WindowBackdropModeMicaAlt">Mica Alt</sys:String>
+    <sys:String x:Key="WindowBackdropModeNone">Solid (None)</sys:String>
+
+    <sys:String x:Key="FontPresetModeDefault">Default (Use Font Below)</sys:String>
+    <sys:String x:Key="FontPresetModeGoogleSans">Modern Sans (Google Style)</sys:String>
+    <sys:String x:Key="FontPresetModeClaudeEditorial">Editorial Reading (Claude Style)</sys:String>
 
     <sys:String x:Key="LangEnumAuto">Авто</sys:String>
     <sys:String x:Key="LangEnumChineseSimplified">Китайська (спрощена)</sys:String>

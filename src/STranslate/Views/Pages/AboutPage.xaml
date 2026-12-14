@@ -276,9 +276,6 @@
                                 <Button Command="{Binding OpenWizardCommand}">
                                     <ui:IconAndText Content="{DynamicResource Wizard}" Icon="{x:Static ui:FluentSystemIcons.PlayMultiple_16_Regular}" />
                                 </Button>
-                                <Button Command="{Binding DonateCommand}" Style="{DynamicResource {x:Static ui:ThemeKeys.AccentButtonStyleKey}}">
-                                    <ui:IconAndText Content="{DynamicResource Donate}" Icon="{x:Static ui:FluentSystemIcons.DrinkCoffee_20_Filled}" />
-                                </Button>
                             </ikw:SimpleStackPanel>
                         </ui:SettingsCard>
 

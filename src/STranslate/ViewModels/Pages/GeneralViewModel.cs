@@ -39,6 +39,8 @@ public partial class GeneralViewModel : SearchViewModelBase
     private readonly Internationalization _i18n;
     private readonly Action _preprocessingLanguageChanged;
 
+    public bool IsWindowBackdropSupported => WindowBackdropService.IsSystemBackdropSupported;
+
     public string TextPreprocessingStatus => Settings.TextPreprocessing is { InvalidConfiguration: not null }
         ? _i18n.GetTranslation("TranslatePreprocessingInvalidConfiguration")
         : Settings.TextPreprocessing is { IsEnabled: true } configuration
@@ -67,7 +69,11 @@ public partial class GeneralViewModel : SearchViewModelBase
     public ObservableCollection<string> AvailableHeaderActions { get; } = [];
 
     [RelayCommand]
-    private void ResetFontFamily() => Settings.FontFamily = Win32Helper.GetSystemDefaultFont();
+    private void ResetFontFamily()
+    {
+        Settings.FontPreset = FontPresetMode.Default;
+        Settings.FontFamily = Win32Helper.GetSystemDefaultFont();
+    }
 
     [RelayCommand]
     private void ResetAutoTransDelay() => Settings.AutoTranslateDelayMs = 500;

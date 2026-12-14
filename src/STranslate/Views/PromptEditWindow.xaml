@@ -40,7 +40,7 @@
 
     <Grid Margin="24,40,24,24">
         <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="240" />
+            <ColumnDefinition Width="268" />
             <ColumnDefinition Width="8" />
             <ColumnDefinition Width="*" />
         </Grid.ColumnDefinitions>
@@ -62,10 +62,10 @@
                 Grid.Row="0"
                 Margin="0,0,0,16"
                 Padding="12,8"
-                Background="{DynamicResource CardBackgroundFillColorDefaultBrush}"
-                BorderBrush="{DynamicResource CardStrokeColorDefaultBrush}"
+                Background="{DynamicResource STGlassSubtleBackground}"
+                BorderBrush="{DynamicResource STGlassCardBorderBrush}"
                 BorderThickness="1"
-                CornerRadius="6">
+                CornerRadius="{DynamicResource STControlCornerRadius}">
                 <TextBlock
                     FontWeight="SemiBold"
                     Foreground="{DynamicResource TextFillColorPrimaryBrush}"
@@ -79,18 +79,24 @@
                 Orientation="Horizontal"
                 Spacing="6">
                 <Button
-                    Padding="12,6"
+                    Padding="10,6"
                     Command="{Binding AddPromptCommand}"
                     Content="{DynamicResource Add}"
                     FontSize="{DynamicResource STControlFontSize12}"
                     Style="{StaticResource AccentButtonStyle}" />
                 <Button
-                    Padding="12,6"
+                    Padding="10,6"
                     Command="{Binding CopyPromptCommand}"
                     Content="{DynamicResource Copy}"
                     FontSize="{DynamicResource STControlFontSize12}" />
                 <Button
-                    Padding="12,6"
+                    Padding="10,6"
+                    Click="OnRenamePromptClick"
+                    Content="{DynamicResource Rename}"
+                    FontSize="{DynamicResource STControlFontSize12}"
+                    IsEnabled="{Binding SelectedPrompt, Converter={cnvt:NullToBoolInverseConverter}}" />
+                <Button
+                    Padding="10,6"
                     Command="{Binding RemovePromptCommand}"
                     Content="{DynamicResource Delete}"
                     FontSize="{DynamicResource STControlFontSize12}" />
@@ -99,16 +105,18 @@
             <!--  Prompt 列表  -->
             <Border
                 Grid.Row="2"
-                Background="{DynamicResource LayerFillColorDefaultBrush}"
-                BorderBrush="{DynamicResource CardStrokeColorDefaultBrush}"
+                Background="{DynamicResource STGlassCardBackground}"
+                BorderBrush="{DynamicResource STGlassCardBorderBrush}"
                 BorderThickness="1"
-                CornerRadius="6">
+                CornerRadius="{DynamicResource STCardCornerRadius}">
                 <ListBox
+                    x:Name="PromptListBox"
                     Margin="4"
                     dd:DragDrop.IsDragSource="True"
                     dd:DragDrop.IsDropTarget="True"
                     Background="Transparent"
                     ItemsSource="{Binding Prompts}"
+                    KeyDown="OnPromptListBoxKeyDown"
                     SelectedItem="{Binding SelectedPrompt}">
                     <ListBox.ItemContainerStyle>
                         <Style BasedOn="{StaticResource {x:Type ListBoxItem}}" TargetType="ListBoxItem">
@@ -123,7 +131,12 @@
                     </ListBox.ItemContainerStyle>
                     <ListBox.ItemTemplate>
                         <DataTemplate>
-                            <Grid>
+                            <Grid Background="Transparent">
+                                <Grid.ContextMenu>
+                                    <ContextMenu>
+                                        <MenuItem Click="OnRenamePromptClick" Header="{DynamicResource Rename}" />
+                                    </ContextMenu>
+                                </Grid.ContextMenu>
                                 <Grid.ColumnDefinitions>
                                     <ColumnDefinition Width="*" />
                                     <ColumnDefinition Width="40" />
@@ -159,6 +172,7 @@
                 <RowDefinition Height="Auto" />
                 <RowDefinition Height="Auto" />
                 <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
                 <RowDefinition Height="*" />
             </Grid.RowDefinitions>
 
@@ -167,19 +181,41 @@
                 Grid.Row="0"
                 Margin="0,0,0,16"
                 Padding="12,8"
-                Background="{DynamicResource CardBackgroundFillColorDefaultBrush}"
-                BorderBrush="{DynamicResource CardStrokeColorDefaultBrush}"
+                Background="{DynamicResource STGlassSubtleBackground}"
+                BorderBrush="{DynamicResource STGlassCardBorderBrush}"
                 BorderThickness="1"
-                CornerRadius="6">
+                CornerRadius="{DynamicResource STControlCornerRadius}">
                 <TextBlock
                     FontWeight="SemiBold"
                     Foreground="{DynamicResource TextFillColorPrimaryBrush}"
                     Text="{DynamicResource PromptDetails}" />
             </Border>
 
+            <!--  Prompt 名称编辑  -->
+            <Grid Grid.Row="1" Margin="0,0,0,12">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <TextBlock
+                    Grid.Column="0"
+                    Margin="0,0,10,0"
+                    VerticalAlignment="Center"
+                    FontWeight="SemiBold"
+                    Foreground="{DynamicResource TextFillColorPrimaryBrush}"
+                    Text="{DynamicResource SharedPromptName}" />
+                <TextBox
+                    x:Name="PromptNameTextBox"
+                    Grid.Column="1"
+                    Padding="10,6"
+                    FontSize="{DynamicResource STControlFontSize13}"
+                    IsEnabled="{Binding SelectedPrompt, Converter={cnvt:NullToBoolInverseConverter}}"
+                    Text="{Binding SelectedPrompt.Name, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+            </Grid>
+
             <!--  提示项操作按钮  -->
             <ikw:SimpleStackPanel
-                Grid.Row="1"
+                Grid.Row="2"
                 Margin="0,0,0,12"
                 Orientation="Horizontal"
                 Spacing="10">
@@ -202,7 +238,7 @@
             </ikw:SimpleStackPanel>
 
             <!--  提示项编辑区域  -->
-            <Grid Grid.Row="2" Grid.RowSpan="2">
+            <Grid Grid.Row="3" Grid.RowSpan="2">
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="200" />
                     <ColumnDefinition Width="8" />
@@ -212,10 +248,10 @@
                 <!--  提示项列表  -->
                 <Border
                     Grid.Column="0"
-                    Background="{DynamicResource LayerFillColorDefaultBrush}"
-                    BorderBrush="{DynamicResource CardStrokeColorDefaultBrush}"
+                    Background="{DynamicResource STGlassCardBackground}"
+                    BorderBrush="{DynamicResource STGlassCardBorderBrush}"
                     BorderThickness="1"
-                    CornerRadius="6">
+                    CornerRadius="{DynamicResource STCardCornerRadius}">
                     <ListBox
                         Margin="4"
                         dd:DragDrop.IsDragSource="True"
@@ -259,10 +295,10 @@
                         Grid.Row="0"
                         Margin="0,0,0,12"
                         Padding="12,10"
-                        Background="{DynamicResource CardBackgroundFillColorDefaultBrush}"
-                        BorderBrush="{DynamicResource CardStrokeColorDefaultBrush}"
+                        Background="{DynamicResource STGlassSubtleBackground}"
+                        BorderBrush="{DynamicResource STGlassCardBorderBrush}"
                         BorderThickness="1"
-                        CornerRadius="6">
+                        CornerRadius="{DynamicResource STControlCornerRadius}">
                         <ikw:SimpleStackPanel Spacing="5">
                             <Grid>
                                 <Grid.ColumnDefinitions>
@@ -323,10 +359,10 @@
                     <!--  内容编辑  -->
                     <Border
                         Grid.Row="1"
-                        Background="{DynamicResource LayerFillColorDefaultBrush}"
-                        BorderBrush="{DynamicResource CardStrokeColorDefaultBrush}"
+                        Background="{DynamicResource STGlassCardBackground}"
+                        BorderBrush="{DynamicResource STGlassCardBorderBrush}"
                         BorderThickness="1"
-                        CornerRadius="6">
+                        CornerRadius="{DynamicResource STCardCornerRadius}">
                         <TextBox
                             Padding="12"
                             AcceptsReturn="True"

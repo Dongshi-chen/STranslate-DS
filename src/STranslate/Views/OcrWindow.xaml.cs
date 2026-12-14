@@ -1,5 +1,6 @@
 using CommunityToolkit.Mvvm.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection;
+using STranslate.Core;
 using STranslate.Helpers;
 using STranslate.ViewModels;
 using System.ComponentModel;
@@ -21,6 +22,9 @@ public partial class OcrWindow
             DataContext = _viewModel;
 
             InitializeComponent();
+            var settings = _serviceScope.ServiceProvider.GetService<Settings>();
+            if (settings is not null)
+                WindowBackdropService.ApplyToWindow(this, settings.WindowBackdrop);
         }
         catch
         {

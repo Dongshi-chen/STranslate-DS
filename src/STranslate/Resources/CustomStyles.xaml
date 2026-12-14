@@ -150,15 +150,15 @@
 
     <Style x:Key="AnimatedExpanderCardStyle" TargetType="Expander">
         <Setter Property="IsTabStop" Value="False" />
-        <Setter Property="Background" Value="{DynamicResource ExpanderContentBackground}" />
+        <Setter Property="Background" Value="{DynamicResource STGlassCardBackground}" />
         <Setter Property="MinWidth" Value="{DynamicResource FlyoutThemeMinWidth}" />
         <Setter Property="MinHeight" Value="{DynamicResource ExpanderMinHeight}" />
         <Setter Property="BorderThickness" Value="{DynamicResource ExpanderContentDownBorderThickness}" />
-        <Setter Property="BorderBrush" Value="{DynamicResource ExpanderContentBorderBrush}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource STGlassCardBorderBrush}" />
         <Setter Property="Padding" Value="{DynamicResource ExpanderContentPadding}" />
         <Setter Property="HorizontalAlignment" Value="Left" />
         <Setter Property="VerticalAlignment" Value="Center" />
-        <Setter Property="ui:ControlHelper.CornerRadius" Value="{DynamicResource ControlCornerRadius}" />
+        <Setter Property="ui:ControlHelper.CornerRadius" Value="{DynamicResource STCardCornerRadius}" />
         <Setter Property="OverridesDefaultStyle" Value="True" />
         <Setter Property="HorizontalContentAlignment" Value="Stretch" />
         <Setter Property="VerticalContentAlignment" Value="Stretch" />
@@ -178,8 +178,8 @@
                             VerticalContentAlignment="{DynamicResource ExpanderHeaderVerticalContentAlignment}"
                             ui:ControlHelper.CornerRadius="{TemplateBinding ui:ControlHelper.CornerRadius}"
                             AutomationProperties.AutomationId="ExpanderToggleButton"
-                            Background="{DynamicResource ExpanderHeaderBackground}"
-                            BorderBrush="{DynamicResource ExpanderHeaderBorderBrush}"
+                            Background="{DynamicResource STGlassSubtleBackground}"
+                            BorderBrush="{DynamicResource STGlassCardBorderBrush}"
                             BorderThickness="{DynamicResource ExpanderHeaderBorderThickness}"
                             Content="{TemplateBinding Header}"
                             ContentTemplate="{TemplateBinding HeaderTemplate}"

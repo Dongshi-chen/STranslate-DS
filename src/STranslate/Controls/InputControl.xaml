@@ -47,7 +47,7 @@
                                         x:Name="ContentBorder"
                                         Padding="2,1"
                                         Background="Transparent"
-                                        CornerRadius="{DynamicResource {x:Static ui:ThemeKeys.ControlCornerRadiusKey}}">
+                                        CornerRadius="{DynamicResource STBadgeCornerRadius}">
                                         <TextBlock
                                             x:Name="ContentText"
                                             HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
@@ -112,10 +112,11 @@
     </Style>
 
     <Style TargetType="{x:Type control:InputControl}">
-        <Setter Property="Background" Value="{DynamicResource SettingsCardBackground}" />
-        <Setter Property="BorderBrush" Value="{DynamicResource SettingsCardBorderBrush}" />
+        <Setter Property="Background" Value="{DynamicResource STGlassCardBackground}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource STGlassCardBorderBrush}" />
         <Setter Property="BorderThickness" Value="{DynamicResource SettingsCardBorderThickness}" />
-        <Setter Property="Padding" Value="10,5,6,6" />
+        <Setter Property="CornerRadius" Value="{DynamicResource STCardCornerRadius}" />
+        <Setter Property="Padding" Value="12,8,8,8" />
         <Setter Property="MinHeight" Value="80" />
         <Setter Property="MaxHeight" Value="200" />
         <Setter Property="Template">
@@ -142,6 +143,7 @@
                                 Background="Transparent"
                                 BorderBrush="Transparent"
                                 BorderThickness="0"
+                                FontFamily="{DynamicResource STReadingFontFamily}"
                                 Text="{Binding RelativeSource={RelativeSource Mode=TemplatedParent}, Path=Text, UpdateSourceTrigger=PropertyChanged}"
                                 TextWrapping="Wrap">
                                 <control:ReplacementTextBox.FlowDirection>
@@ -221,7 +223,7 @@
                                     Background="{DynamicResource {x:Static ui:ThemeKeys.ControlFillColorDefaultBrushKey}}"
                                     BorderBrush="{DynamicResource {x:Static ui:ThemeKeys.ControlElevationBorderBrushKey}}"
                                     BorderThickness="{DynamicResource {x:Static ui:ThemeKeys.ButtonBorderThemeThicknessKey}}"
-                                    CornerRadius="{DynamicResource {x:Static ui:ThemeKeys.ControlCornerRadiusKey}}"
+                                    CornerRadius="{DynamicResource STBadgeCornerRadius}"
                                     Visibility="{Binding RelativeSource={RelativeSource Mode=TemplatedParent}, Path=IdentifiedLanguage, Converter={cnvt:EqualToVisibilityInverseConverter}}">
                                     <ikw:SimpleStackPanel Orientation="Horizontal">
                                         <ComboBox

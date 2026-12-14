@@ -113,6 +113,8 @@
     <sys:String x:Key="General_ShowQrCodeItemInNotifyIconMenu">트레이 메뉴에 QR 코드 표시</sys:String>
     <sys:String x:Key="General_ColorTheme">색상 테마</sys:String>
     <sys:String x:Key="General_ColorThemeDescription">표시할 색상 테마를 선택합니다.</sys:String>
+    <sys:String x:Key="General_WindowBackdrop">Window Backdrop</sys:String>
+    <sys:String x:Key="General_WindowBackdropDescription">Choose the native window backdrop material (requires Win11 22H2+).</sys:String>
     <sys:String x:Key="General_ColorThemeButtonVisible">메인 화면에 테마 버튼 표시</sys:String>
     <sys:String x:Key="General_HideInputBox">입력 상자 숨기기</sys:String>
     <sys:String x:Key="General_HideInputBoxDescription">입력 상자를 숨길지 여부입니다.</sys:String>
@@ -151,6 +153,8 @@
     <sys:String x:Key="General_ShowBackTranslation">역번역 버튼 표시</sys:String>
     <sys:String x:Key="General_ShowPrompt">프롬프트</sys:String>
     <sys:String x:Key="General_ShowPromptDescription">메인 화면에 AI 번역 서비스의 프롬프트 전환 버튼 표시 여부.</sys:String>
+    <sys:String x:Key="General_FontPreset">Font Style Preset</sys:String>
+    <sys:String x:Key="General_FontPresetDescription">Composite CJK/Latin font presets; "Default" uses the custom font below.</sys:String>
     <sys:String x:Key="General_FontFamily">글꼴</sys:String>
     <sys:String x:Key="General_HistoryCount">기록 저장 수</sys:String>
     <sys:String x:Key="General_CopyAfterTranslation">번역 후 복사</sys:String>
@@ -593,6 +597,17 @@
     <sys:String x:Key="ColorSchemeDefault">시스템 따름</sys:String>
     <sys:String x:Key="ColorSchemeLight">라이트</sys:String>
     <sys:String x:Key="ColorSchemeDark">다크</sys:String>
+
+    <sys:String x:Key="WindowBackdropModeAuto">Smart Auto</sys:String>
+    <sys:String x:Key="WindowBackdropModeAcrylic">Acrylic</sys:String>
+    <sys:String x:Key="WindowBackdropModeAcrylicAlwaysOn">Always-On Acrylic</sys:String>
+    <sys:String x:Key="WindowBackdropModeMica">Mica</sys:String>
+    <sys:String x:Key="WindowBackdropModeMicaAlt">Mica Alt</sys:String>
+    <sys:String x:Key="WindowBackdropModeNone">Solid (None)</sys:String>
+
+    <sys:String x:Key="FontPresetModeDefault">Default (Use Font Below)</sys:String>
+    <sys:String x:Key="FontPresetModeGoogleSans">Modern Sans (Google Style)</sys:String>
+    <sys:String x:Key="FontPresetModeClaudeEditorial">Editorial Reading (Claude Style)</sys:String>
 
     <sys:String x:Key="LangEnumAuto">자동 인식</sys:String>
     <sys:String x:Key="LangEnumChineseSimplified">중국어 간체</sys:String>

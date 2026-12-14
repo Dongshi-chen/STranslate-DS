@@ -116,6 +116,8 @@
     <sys:String x:Key="General_ShowQrCodeItemInNotifyIconMenu">Show QR Code in Tray Menu</sys:String>
     <sys:String x:Key="General_ColorTheme">Color Theme</sys:String>
     <sys:String x:Key="General_ColorThemeDescription">Choose the color theme to display.</sys:String>
+    <sys:String x:Key="General_WindowBackdrop">Window Backdrop</sys:String>
+    <sys:String x:Key="General_WindowBackdropDescription">Choose the native window backdrop material (Smart Auto uses Mica Alt on main window, Acrylic on popups, Mica on settings; requires Win11 22H2+).</sys:String>
     <sys:String x:Key="General_ColorThemeButtonVisible">Show Color Theme button on main interface</sys:String>
     <sys:String x:Key="General_HideInputBox">Hide Input Box</sys:String>
     <sys:String x:Key="General_HideInputBoxDescription">Whether to hide the input box.</sys:String>
@@ -154,6 +156,8 @@
     <sys:String x:Key="General_ShowBackTranslation">Show back translation button</sys:String>
     <sys:String x:Key="General_ShowPrompt">Show Prompt</sys:String>
     <sys:String x:Key="General_ShowPromptDescription">Whether to display the prompt switch button for AI translation services on the main interface</sys:String>
+    <sys:String x:Key="General_FontPreset">Font Style Preset</sys:String>
+    <sys:String x:Key="General_FontPresetDescription">Composite CJK/Latin font presets; "Default" uses the custom font below.</sys:String>
     <sys:String x:Key="General_FontFamily">FontFamily</sys:String>
     <sys:String x:Key="General_HistoryCount">History Count</sys:String>
     <sys:String x:Key="General_CopyAfterTranslation">Copy After Translation</sys:String>
@@ -629,6 +633,17 @@
     <sys:String x:Key="ColorSchemeDefault">System</sys:String>
     <sys:String x:Key="ColorSchemeLight">Light</sys:String>
     <sys:String x:Key="ColorSchemeDark">Dark</sys:String>
+
+    <sys:String x:Key="WindowBackdropModeAuto">Smart Auto</sys:String>
+    <sys:String x:Key="WindowBackdropModeAcrylic">Acrylic</sys:String>
+    <sys:String x:Key="WindowBackdropModeAcrylicAlwaysOn">Always-On Acrylic</sys:String>
+    <sys:String x:Key="WindowBackdropModeMica">Mica</sys:String>
+    <sys:String x:Key="WindowBackdropModeMicaAlt">Mica Alt</sys:String>
+    <sys:String x:Key="WindowBackdropModeNone">Solid (None)</sys:String>
+
+    <sys:String x:Key="FontPresetModeDefault">Default (Use Font Below)</sys:String>
+    <sys:String x:Key="FontPresetModeGoogleSans">Modern Sans (Google Style)</sys:String>
+    <sys:String x:Key="FontPresetModeClaudeEditorial">Editorial Reading (Claude Style)</sys:String>
 
     <sys:String x:Key="LangEnumAuto">Auto</sys:String>
     <sys:String x:Key="LangEnumChineseSimplified">Chinese (Simplified)</sys:String>

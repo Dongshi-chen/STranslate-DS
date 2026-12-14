@@ -1,8 +1,15 @@
+using CommunityToolkit.Mvvm.DependencyInjection;
+using STranslate.Controls;
+using STranslate.Core;
 using STranslate.Helpers;
 using STranslate.Plugin;
 using STranslate.ViewModels;
 using System.Collections.ObjectModel;
 using System.ComponentModel;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Input;
+using System.Windows.Media;
 
 namespace STranslate.Views;
 
@@ -15,8 +22,63 @@ public partial class PromptEditWindow
     {
         InitializeComponent();
 
+        if (Ioc.Default.GetService<Settings>() is { } settings)
+            WindowBackdropService.ApplyToWindow(this, settings.WindowBackdrop);
+
         _viewModel = new PromptEditViewModel(prompts, roles);
         DataContext = _viewModel;
+    }
+
+    private void OnRenamePromptClick(object sender, RoutedEventArgs e)
+    {
+        if (sender is MenuItem { DataContext: Prompt clickedPrompt })
+            PromptListBox.SelectedItem = clickedPrompt;
+
+        BeginRenameSelectedPrompt();
+    }
+
+    private void OnPromptListBoxKeyDown(object sender, KeyEventArgs e)
+    {
+        if (e.Key != Key.F2)
+            return;
+
+        BeginRenameSelectedPrompt();
+        e.Handled = true;
+    }
+
+    private void BeginRenameSelectedPrompt()
+    {
+        if (PromptListBox.SelectedItem is null)
+            return;
+
+        if (PromptListBox.ItemContainerGenerator.ContainerFromItem(PromptListBox.SelectedItem) is DependencyObject container)
+        {
+            var editable = FindVisualChild<EditableTextBlock>(container);
+            if (editable is not null && editable.BeginEditCommand.CanExecute(null))
+            {
+                editable.BeginEditCommand.Execute(null);
+                return;
+            }
+        }
+
+        PromptNameTextBox.Focus();
+        PromptNameTextBox.SelectAll();
+    }
+
+    private static T? FindVisualChild<T>(DependencyObject parent) where T : DependencyObject
+    {
+        var count = VisualTreeHelper.GetChildrenCount(parent);
+        for (var i = 0; i < count; i++)
+        {
+            var child = VisualTreeHelper.GetChild(parent, i);
+            if (child is T target)
+                return target;
+
+            var nested = FindVisualChild<T>(child);
+            if (nested is not null)
+                return nested;
+        }
+        return null;
     }
 
     protected override void OnClosing(CancelEventArgs e)

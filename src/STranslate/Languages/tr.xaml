@@ -116,6 +116,8 @@
     <sys:String x:Key="General_ShowQrCodeItemInNotifyIconMenu">Tepsi Menüsünde QR Kodu Göster</sys:String>
     <sys:String x:Key="General_ColorTheme">Renk Teması</sys:String>
     <sys:String x:Key="General_ColorThemeDescription">Görüntülenecek renk temasını seçin.</sys:String>
+    <sys:String x:Key="General_WindowBackdrop">Window Backdrop</sys:String>
+    <sys:String x:Key="General_WindowBackdropDescription">Choose the native window backdrop material (requires Win11 22H2+).</sys:String>
     <sys:String x:Key="General_ColorThemeButtonVisible">Ana arayüzde Renk Teması düğmesini göster</sys:String>
     <sys:String x:Key="General_HideInputBox">Giriş Kutusunu Gizle</sys:String>
     <sys:String x:Key="General_HideInputBoxDescription">Giriş kutusunun gizlenip gizlenmeyeceği.</sys:String>
@@ -154,6 +156,8 @@
     <sys:String x:Key="General_ShowBackTranslation">Geri çeviri düğmesini göster</sys:String>
     <sys:String x:Key="General_ShowPrompt">İstemi Göster</sys:String>
     <sys:String x:Key="General_ShowPromptDescription">AI çeviri hizmetleri için istem değiştirme düğmesinin ana arayüzde gösterilip gösterilmeyeceği.</sys:String>
+    <sys:String x:Key="General_FontPreset">Font Style Preset</sys:String>
+    <sys:String x:Key="General_FontPresetDescription">Composite CJK/Latin font presets; "Default" uses the custom font below.</sys:String>
     <sys:String x:Key="General_FontFamily">Yazı Tipi Ailesi</sys:String>
     <sys:String x:Key="General_HistoryCount">Geçmiş Sayısı</sys:String>
     <sys:String x:Key="General_CopyAfterTranslation">Çeviriden Sonra Kopyala</sys:String>
@@ -609,6 +613,17 @@
     <sys:String x:Key="ColorSchemeDefault">Sistem</sys:String>
     <sys:String x:Key="ColorSchemeLight">Açık</sys:String>
     <sys:String x:Key="ColorSchemeDark">Koyu</sys:String>
+
+    <sys:String x:Key="WindowBackdropModeAuto">Smart Auto</sys:String>
+    <sys:String x:Key="WindowBackdropModeAcrylic">Acrylic</sys:String>
+    <sys:String x:Key="WindowBackdropModeAcrylicAlwaysOn">Always-On Acrylic</sys:String>
+    <sys:String x:Key="WindowBackdropModeMica">Mica</sys:String>
+    <sys:String x:Key="WindowBackdropModeMicaAlt">Mica Alt</sys:String>
+    <sys:String x:Key="WindowBackdropModeNone">Solid (None)</sys:String>
+
+    <sys:String x:Key="FontPresetModeDefault">Default (Use Font Below)</sys:String>
+    <sys:String x:Key="FontPresetModeGoogleSans">Modern Sans (Google Style)</sys:String>
+    <sys:String x:Key="FontPresetModeClaudeEditorial">Editorial Reading (Claude Style)</sys:String>
 
     <sys:String x:Key="LangEnumAuto">Otomatik</sys:String>
     <sys:String x:Key="LangEnumChineseSimplified">Çince (Basitleştirilmiş)</sys:String>

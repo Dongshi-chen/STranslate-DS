@@ -1,0 +1,11 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <sys:String x:Key="STranslate_Plugin_Tts_AntigravityEdge_Voice">声音</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_AntigravityEdge_Voice_Description">可从下拉列表选择常用英文音色，或手动输入任意微软 Edge Neural 音色名</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_AntigravityEdge_Speed">语速</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_AntigravityEdge_Pitch">音调</sys:String>
+
+</ResourceDictionary>

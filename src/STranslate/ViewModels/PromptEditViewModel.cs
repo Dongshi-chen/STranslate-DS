@@ -256,6 +256,10 @@ public partial class PromptEditViewModel : ObservableObject, IDisposable
         _originalPrompts.Clear();
         foreach (var prompt in Prompts)
         {
+            var trimmedName = prompt.Name?.Trim();
+            prompt.Name = string.IsNullOrWhiteSpace(trimmedName)
+                ? _i18n.GetTranslation("NewPrompt")
+                : trimmedName;
             _originalPrompts.Add(prompt.Clone());
         }
 
