@@ -5,10 +5,10 @@ using System.Runtime.CompilerServices;
 #if DEBUG
 
 [assembly: AssemblyConfiguration("Debug")]
-[assembly: AssemblyDescription("Debug build, https://github.com/STranslate/STranslate")]
+[assembly: AssemblyDescription("Debug build, https://github.com/Dongshi-chen/STranslate-DS")]
 #else
 [assembly: AssemblyConfiguration("Release")]
-[assembly: AssemblyDescription("Release build, https://github.com/STranslate/STranslate")]
+[assembly: AssemblyDescription("Release build, https://github.com/Dongshi-chen/STranslate-DS")]
 #endif
 
 [assembly: AssemblyCompany("STranslate")]
@@ -17,7 +17,7 @@ using System.Runtime.CompilerServices;
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 [assembly: ComVisible(false)]
-[assembly: AssemblyVersion("1.0.0")]
-[assembly: AssemblyFileVersion("1.0.0")]
-[assembly: AssemblyInformationalVersion("1.0.0")]
+[assembly: AssemblyVersion("2.0.13")]
+[assembly: AssemblyFileVersion("2.0.13")]
+[assembly: AssemblyInformationalVersion("2.0.13")]
 [assembly: InternalsVisibleTo("STranslate.Tests")]

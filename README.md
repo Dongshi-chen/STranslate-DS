@@ -1,93 +1,46 @@
 <div align="center">
 
 <p>
-<a href="https://github.com/STranslate/STranslate" target="_blank">
-<img align="center" alt="STranslate" width="200" src="./images/favicon.svg" />
-</a>
+  <img align="center" alt="STranslate-DS" width="160" src="./images/favicon.svg" />
 </p>
+
+<h1 align="center">STranslate-DS</h1>
+
 <p>
-<a href="https://github.com/STranslate/STranslate/blob/main/LICENSE" target="_self">
- <img alt="Latest GitHub release" src="https://img.shields.io/github/license/ZGGSONG/STranslate" />
-</a>
-<a href="https://github.com/STranslate/STranslate/releases/latest" target="_blank">
- <img alt="Latest GitHub release" src="https://img.shields.io/github/release/ZGGSONG/STranslate.svg" />
-</a>
-<a href="https://github.com/STranslate/STranslate/releases" target="_self">
- <img alt="Downloads" src="https://img.shields.io/github/downloads/ZGGSONG/STranslate/total" />
-</a>
-<a href="https://github.com/STranslate/STranslate/discussions" target="_self">
- <img alt="Discussions" src="https://img.shields.io/github/discussions/ZGGSONG/STranslate" />
-</a>
+  <a href="./LICENSE"><img alt="License" src="https://img.shields.io/github/license/Dongshi-chen/STranslate-DS" /></a>
+  <a href="https://github.com/Dongshi-chen/STranslate-DS/releases"><img alt="Version" src="https://img.shields.io/badge/version-v2.0.13-blue" /></a>
 </p>
 
-<h1 align="center">STranslate 2.0</h1>
+<p><strong>English</strong> | <a href="./README_ZH.md">简体中文</a></p>
 
-**English** | [**简体中文**](./README_ZH.md)
-
-<p align="center">
-  <a href="https://trendshift.io/repositories/15843" target="_blank">
-    <img src="https://trendshift.io/api/badge/repositories/15843" alt="STranslate%2FSTranslate | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/>
-  </a>
-
-  <a href="https://hellogithub.com/repository/STranslate/STranslate" target="_blank">
-    <img src="https://api.hellogithub.com/v1/widgets/recommend.svg?rid=2af2034bb1e84122aac1d39046be20ec&claim_uid=WnBC6wua27iPR9t&theme=neutral" alt="Featured｜HelloGitHub" style="width: 250px; height: 54px;" width="250" height="54" />
-  </a>
-</p>
-
-<p align="center">A <strong>ready-to-go</strong> translation and OCR tool developed with WPF.</p>
+<p>A lightweight, refined Windows translation &amp; OCR desktop utility customized from <strong>STranslate (v2.0.12)</strong> (WPF / .NET 10).</p>
 
 </div>
 
-## Access
+---
 
-| Overseas | Domestic |
-| :--: | :--: |
-| **[Github](https://github.com/STranslate/STranslate)** | **[Gitee](https://gitee.com/zggsong/STranslate)** |
+## ✨ What's New & Changed (over upstream v2.0.12)
 
-## Installation
+- **Direct Microsoft Edge TTS Plugin (`Antigravity-New TTS`)**: Connects directly to Microsoft's official Edge Read Aloud WebSocket endpoint (`Sec-MS-GEC v2`, no third-party relay), with dynamic `xml:lang` extraction, default `en-US-AriaNeural`, and preset English voices.
+- **Prompt Renaming**: Added a Rename button, context menu item, `F2` shortcut, and right-panel prompt name editor to `PromptEditWindow`.
+- **Airy Glass UI & Always-On Acrylic**: Centralized glass surface & corner-radius tokens with live switching across `Smart Auto`, `Acrylic`, `Always-On Acrylic`, `Mica`, `Mica Alt`, and `Solid (None)` (including Win11/transparency fallbacks).
+- **Composite CJK/Latin Font Presets**: Choose between `Default`, `Modern Sans (Google Style)`, and `Editorial Reading (Claude Style)` (clean sans UI + serif/WenKai reading text).
+- **Clean About Page**: Removed the donate button while keeping original author copyright and project acknowledgments intact.
 
-Download the latest [Release](https://github.com/STranslate/STranslate/releases) version and extract it to use.
+## 🛠️ Build & Run
 
-## Usage
+- **Requirements**: Windows 10 / 11, [.NET 10 SDK](https://dotnet.microsoft.com/)
+- **Build**:
+  ```powershell
+  dotnet build .\src\STranslate.slnx -c Release
+  ```
+- **Output**:
+  - App binary: `src\.artifacts\Release\STranslate.exe`
+  - Standalone Edge TTS plugin: `src\.artifacts\Release\Plugins\STranslate.Plugin.Tts.AntigravityEdge\`
 
-[Document](https://stranslate.zggsong.com)
+> For general usage and plugin docs, see the upstream documentation: [stranslate.zggsong.com](https://stranslate.zggsong.com)
 
-## Discussion
+## 🙏 Credits & License
 
-If you have questions, please go to [Discussions](https://github.com/STranslate/STranslate/discussions) for discussion.
-
-> If you want to join the user exchange group, you can scan the QR code below
-
-<img src="./images/telegram_group.jpg" Width="160" />
-
-## Support the project
-
-<a href="https://jb.gg/OpenSourceSupport"><img src="./images/jb_beam.svg" /></a>
-
-## Donations
-
-If you like it, you can buy the author a cup of coffee.
-
-> Thank you to those who rewarded me [Sponsor List](Sponsor.md)
-
-| WeChat | Alipay |
-| :--: | :--: |
-|![wehcatpay](./images/wechatpay.jpg) | ![alipay](./images/alipay.jpg) |
-
-## Author & Maintainer
-
-**STranslate**
-
-Copyright © [zggsong](https://github.com/zggsong)
-
-- Original author: [zggsong](https://github.com/zggsong)
-- Organization: [STranslate](https://github.com/STranslate)
-- License: [MIT](./LICENSE)
-
-> [Website](https://stranslate.zggsong.com) [Blog](https://www.zggsong.com)
-
-
-## Star History
-
-[![Star History Chart](https://star-history.dera.page/svg?repos=STranslate/STranslate&type=Date)](https://star-history.dera.page/#STranslate/STranslate&Date)
-
+- Built upon **[STranslate](https://github.com/STranslate/STranslate)** by [@zggsong](https://github.com/zggsong) and all upstream contributors.
+- Licensed under the **[MIT License](./LICENSE)**.

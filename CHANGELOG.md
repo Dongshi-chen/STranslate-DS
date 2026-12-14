@@ -1,16 +1,18 @@
-## 更新
+## v2.0.13（基于上游 v2.0.12 定制）
 
-- 添加：常规设置新增「优先使用 UI Automation 取词」开关，默认开启。关闭后，划词和增量翻译会直接模拟复制来读取选中文本 #844
-- 修复：HTTP 日志可能明文记录 API 密钥、访问令牌等凭据的问题，错误日志中的敏感信息也会脱敏 #835
-- 修复：长按截图翻译快捷键可能导致选区完成后没有翻译结果。全局快捷键现在每次按下只触发一次 @Wjavan #846
-- 修复：文本框尚未完成布局时，显示文本替换差异高亮可能引发异常 #843
+### 新增
+- **独立 TTS 插件 `Antigravity-New TTS`**（`STranslate.Plugin.Tts.AntigravityEdge`）：直连微软官方 Edge Read Aloud WebSocket 接口（实现 `Sec-MS-GEC v2` 校验与时钟偏移自动校准），`xml:lang` 随音色名动态提取，默认音色 `en-US-AriaNeural` 并内置常用英文女声下拉预设（`en-US-AvaNeural`、`en-GB-SoniaNeural`、`en-US-JennyNeural`、`en-GB-LibbyNeural`）。
+- **提示词列表重命名能力**：在提示词编辑弹窗新增「重命名」按钮、列表右键菜单、`F2` 快捷键以及右侧「提示词名称」实时输入框，保存时自动裁剪空白并兜底空名称。
+- **玻璃质感与窗口背景材质系统**：新增 `GlassTokens` 统一圆角与分层半透明画刷，以及 `WindowBackdropService` 支持在「通用设置」中实时切换 6 档窗口材质（`智能推荐` / `毛玻璃 Acrylic` / `常驻毛玻璃 Acrylic 常亮` / `云母 Mica` / `云母增强 Mica Alt` / `纯色 None`），内置 Win11 版本与系统透明开关自动回退兜底。
+- **中英复合字体风格预设**：在「通用设置」新增「字体风格预设」（`系统默认` / `现代无衬线 Google 风` / `优雅书卷正文 Claude 风`），实现 UI 与正文阅读字体分层。
 
-## 其他
+### 调整
+- 移除「关于」页面的赞助按钮，完整保留原作者版权声明（`© 2020 zggsong & STranslate Contributors`）与开源致谢。
 
-- [插件市场](https://stranslate.zggsong.com/plugins/)
-- [使用说明](https://stranslate.zggsong.com/docs/)
-- [集成调用](https://stranslate.zggsong.com/docs/invoke/)
-- [安装卸载](https://stranslate.zggsong.com/docs/install/)
-- [FAQ](https://stranslate.zggsong.com/docs/faq/)
+---
 
-**完整更新日志:** [v2.0.11...v2.0.12](https://github.com/STranslate/STranslate/compare/v2.0.11...v2.0.12)
+## v2.0.12（上游基准）
+
+- 添加：常规设置新增「优先使用 UI Automation 取词」开关，默认开启 #844
+- 修复：HTTP 日志脱敏、长按截图翻译快捷键触发、文本替换差异高亮异常 #835 #846 #843
+- 上游变更记录：[v2.0.11...v2.0.12](https://github.com/STranslate/STranslate/compare/v2.0.11...v2.0.12)
